@@ -20,7 +20,7 @@ const WINDOWS_DOWNLOAD_URL =
   "https://github.com/xpreatos/PreCORD/releases/download/v1.1.1/PreCORD-Setup-1.1.1.exe";
 
 // Uzupełnimy po ustaleniu adresu strony aplikacji.
-const WEB_APP_URL = "https://precord-precord.vercel.app/";
+const WEB_APP_URL = "https://precord-beryl.vercel.app/";
 
 function App() {
   const [downloadOpen, setDownloadOpen] = useState(false);
