@@ -19,7 +19,7 @@ import "./App.css";
 const RELEASES_URL = "https://github.com/xpreatos/PreCORD/releases/latest";
 
 // Uzupełnimy po ustaleniu adresu strony aplikacji.
-const WEB_APP_URL = "#";
+const WEB_APP_URL = "https://precord-beryl.vercel.app";
 
 function App() {
   const [downloadOpen, setDownloadOpen] = useState(false);
@@ -32,7 +32,11 @@ function App() {
     <div className="website">
       <nav className="navbar">
         <a href="#" className="brand">
-          <div className="brand-icon">P</div>
+          <img
+  src="/precord-logo.png"
+  alt="PreCORD"
+  className="brand-image"
+/>
           <span>PreCORD</span>
         </a>
 
@@ -165,7 +169,11 @@ function App() {
 
       <footer>
         <a href="#" className="brand footer-brand">
-          <div className="brand-icon">P</div>
+          <img
+  src="/precord-logo.png"
+  alt="PreCORD"
+  className="brand-image"
+/>
           <span>PreCORD</span>
         </a>
 
