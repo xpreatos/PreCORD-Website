@@ -118,7 +118,9 @@ function App() {
           <div className="hero-decoration">
             <div className="decoration-ring ring-one" />
             <div className="decoration-ring ring-two" />
-            <div className="decoration-logo">P</div>
+            <div className="decoration-logo">
+  <img src="/precord-logo.png" alt="PreCORD" />
+</div>
           </div>
         </section>
 
