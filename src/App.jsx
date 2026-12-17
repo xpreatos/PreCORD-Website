@@ -16,11 +16,10 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const WINDOWS_DOWNLOAD_URL =
-  "https://github.com/xpreatos/PreCORD/releases/download/v1.1.1/PreCORD-Setup-1.1.1.exe";
+const RELEASES_URL = "https://github.com/xpreatos/PreCORD/releases/latest";
 
 // Uzupełnimy po ustaleniu adresu strony aplikacji.
-const WEB_APP_URL = "https://precord-beryl.vercel.app/";
+const WEB_APP_URL = "#";
 
 function App() {
   const [downloadOpen, setDownloadOpen] = useState(false);
@@ -33,11 +32,7 @@ function App() {
     <div className="website">
       <nav className="navbar">
         <a href="#" className="brand">
-          <img
-  src="/precord-logo.png"
-  alt="PreCORD"
-  className="brand-icon"
-/>
+          <div className="brand-icon">P</div>
           <span>PreCORD</span>
         </a>
 
@@ -119,11 +114,7 @@ function App() {
           <div className="hero-decoration">
             <div className="decoration-ring ring-one" />
             <div className="decoration-ring ring-two" />
-            <img
-  src="/precord-logo.png"
-  alt="PreCORD"
-  className="decoration-logo"
-/>
+            <div className="decoration-logo">P</div>
           </div>
         </section>
 
@@ -235,14 +226,7 @@ function App() {
                   description="Windows 10 i nowsze"
                   button="Pobierz .exe"
                   active
-                  onClick={() => {
-  const link = document.createElement("a");
-  link.href = WINDOWS_DOWNLOAD_URL;
-  link.download = "PreCORD-Setup-1.1.1.exe";
-  document.body.appendChild(link);
-  link.click();
-  link.remove();
-}}
+                  onClick={() => window.open(RELEASES_URL, "_blank")}
                 />
 
                 <Platform
@@ -262,11 +246,18 @@ function App() {
             ) : (
               <div className="platform-list">
                 <Platform
-                  icon={<Smartphone />}
-                  title="Android"
-                  description="Aplikacja mobilna w przygotowaniu"
-                  button="Wkrótce"
-                />
+  icon={<Smartphone />}
+  title="Android"
+  description="Android 8.0 i nowsze"
+  button="Pobierz APK"
+  active
+  onClick={() =>
+    window.open(
+      "https://github.com/xpreatos/PreCORD/releases/download/v1.1.5/app-debug.apk",
+      "_blank"
+    )
+  }
+/>
 
                 <Platform
                   icon={<Apple />}
