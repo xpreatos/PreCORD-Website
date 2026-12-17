@@ -253,7 +253,7 @@ function App() {
   active
   onClick={() =>
     window.open(
-      "https://github.com/xpreatos/PreCORD/releases/download/v1.1.5/PreCORD-Android",
+      "https://github.com/xpreatos/PreCORD/releases/download/v1.1.5/PreCORD-Android.apk",
       "_blank"
     )
   }
