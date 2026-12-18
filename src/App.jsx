@@ -236,7 +236,13 @@ function App() {
                   description="Windows 10 i nowsze"
                   button="Pobierz .exe"
                   active
-                  onClick={() => window.open(RELEASES_URL, "_blank")}
+onClick={() =>
+  window.open(
+    "https://github.com/xpreatos/PreCORD/releases/download/v1.1.5/PreCORD-Setup-1.1.5.exe",
+    "_blank"
+  )
+}
+                  //r
                 />
 
                 <Platform
